@@ -365,6 +365,16 @@
       margin-top: 24px;
     }
 
+    #cases .cases-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .case-note {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
     .case-card {
       background-color: var(--bg-card);
       border: 1px solid var(--border);
@@ -552,7 +562,8 @@
         max-width: 220px;
       }
 
-      .cases-grid {
+      .cases-grid,
+      #cases .cases-grid {
         grid-template-columns: 1fr;
       }
 
@@ -691,11 +702,22 @@
       </div>
     </section>
 
-    <!-- 3. 實戰案例 -->
+    <!-- 4. 實戰案例 -->
     <section id="cases" class="block">
       <div class="container">
         <h2 class="section-title">實戰案例</h2>
         <div class="cases-grid">
+          <article class="case-card">
+            <div>
+              <span class="case-meta">2017–2026 · 海外市場與品牌轉型</span>
+              <h3>從 OEM 轉型自有品牌，9 年營收成長約 4 倍</h3>
+              <p>情境：企業原本以代工為主，想建立自有品牌並切入日本、韓國、德國等歐盟高門檻市場。</p>
+              <p>做法：一個國家只進一家獨家經銷商，關鍵談判我親自上陣，談完帶業務一起復盤；透過每週固定回顧節奏，把開發、報價與交期落到團隊執行。</p>
+              <p>結果：於 9 年任期內帶領營收從 100 萬美元成長至約 400 萬美元，並曾於 3 年內開發 23 家國際關鍵客戶。</p>
+            </div>
+            <span class="case-note">實戰紀錄（完整長文規劃於《終點線之外》發表）</span>
+          </article>
+
           <article class="case-card">
             <div>
               <span class="case-meta">2026/12 · 團隊管理與制度傳承</span>

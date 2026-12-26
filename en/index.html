@@ -365,6 +365,16 @@
       margin-top: 24px;
     }
 
+    #cases .cases-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .case-note {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
     .case-card {
       background-color: var(--bg-card);
       border: 1px solid var(--border);
@@ -548,7 +558,8 @@
         max-width: 220px;
       }
 
-      .cases-grid {
+      .cases-grid,
+      #cases .cases-grid {
         grid-template-columns: 1fr;
       }
 
@@ -687,11 +698,22 @@
       </div>
     </section>
 
-    <!-- 3. Selected Cases -->
+    <!-- 4. Selected Cases -->
     <section id="cases" class="block">
       <div class="container">
         <h2 class="section-title">Selected Cases</h2>
         <div class="cases-grid">
+          <article class="case-card">
+            <div>
+              <span class="case-meta">2017–2026 · Overseas Expansion &amp; Brand Transformation</span>
+              <h3>OEM-to-OBM Transformation: ~4× Revenue Growth Over 9 Years</h3>
+              <p>Situation: A traditionally OEM-focused business aimed to build its own brand and enter high-barrier markets including Japan, South Korea, and Germany (and the broader EU).</p>
+              <p>Action: Selected one exclusive distributor per country—leading key negotiations personally, debriefing with the sales team afterward, and running fixed weekly reviews to keep execution accountable.</p>
+              <p>Outcome: Grew revenue from USD 1M to approx. USD 4M over a 9-year tenure, including developing 23 key international accounts within 3 years.</p>
+            </div>
+            <span class="case-note">Track record summary (long-form essay planned for Beyond the Finish Line)</span>
+          </article>
+
           <article class="case-card">
             <div>
               <span class="case-meta">2026/12 · Team Management &amp; Handover</span>
