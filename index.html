@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
@@ -256,6 +256,46 @@
       object-fit: cover;
       object-position: center top;
       display: block;
+    }
+
+    /* Metrics Strip */
+    .metrics-strip {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--bg-card);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .metric-item {
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: var(--bg-cream);
+    }
+
+    .metric-value {
+      display: block;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--forest);
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      display: block;
+      font-size: 0.86rem;
+      line-height: 1.45;
+      color: var(--text-muted);
+    }
+
+    [id^="case-"] {
+      scroll-margin-top: 96px;
     }
 
     /* Sections */
@@ -567,6 +607,15 @@
         grid-template-columns: 1fr;
       }
 
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      [id^="case-"] {
+        scroll-margin-top: 120px;
+      }
+
       section.block {
         padding: 40px 0;
         scroll-margin-top: 108px;
@@ -604,8 +653,8 @@
         <div class="hero-copy">
           <h1 class="hero-title">陳科宇 Kevin KY Chen</h1>
           <p class="hero-subtitle">國際商業經營｜海外市場開發｜團隊與制度建立</p>
-          <p class="status-note">我幫新創團隊和中小企業，把海外業務和團隊節奏建起來。約定期間和成果，進場帶團隊執行，階段完成後交接退場，留下一支能自己運作的團隊。</p>           <p class="status-note">目前全職任職於聖佰 HAION，現階段僅開放交流認識、不承接與現職衝突的外部任務；Interim Executive（階段性經營主管）為下一階段職涯方向。</p>
-          <p class="hero-lead">我的專長是協助企業把產品帶進海外市場，建立有獲利能力的商業模式，並讓團隊具備獨立執行的能力。</p>
+          <p class="status-note">目前全職任職於聖佰 HAION，現階段僅開放交流認識、不承接與現職衝突的外部任務；Interim Executive（階段性經營主管）為下一階段職涯方向。</p>
+          <p class="hero-lead">我協助新創團隊與中小企業把產品帶進海外市場，建立有獲利能力的商業模式與業務節奏。約定期間與成果，進場帶團隊執行，階段完成後交接退場。</p>
           <p>近 20 年國外業務經驗，其中 16 年專注在醫療耗材與呼吸照護，市場橫跨歐洲、美國、日本、韓國與其他亞洲市場。於 9 年任期內主導 OEM 轉型 OBM，營收從 100 萬美元成長至約 400 萬美元，並曾於 3 年內開發 23 家國際關鍵客戶。現職帶領業務團隊負責海外市場開發、報價、標案、出貨與客訴協調。</p>
           <p>工作之外，截至 2026 年 12 月完成 13 場全程馬拉松與一場 226 公里超級鐵人賽。看事情我先把事實弄清楚，再跟團隊一起決定下一步。</p>
           <div class="hero-links">
@@ -623,6 +672,30 @@
       </div>
     </section>
 
+    <!-- 核心實績數字條 -->
+    <section class="metrics-strip" aria-label="核心實績">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <span class="metric-value">近 20 年</span>
+            <span class="metric-label">國際 B2B 業務歷練（含 16 年醫材與呼吸照護）</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">約 4 倍</span>
+            <span class="metric-label">9 年主導 OEM 轉型 OBM（100 萬 → 約 400 萬美元）</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">23 家</span>
+            <span class="metric-label">3 年內開發國際關鍵客戶（歐美日韓與墨西哥）</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">+20%／年</span>
+            <span class="metric-label">從零建客服部與 SOP，2011–2015 連續 4 年成長</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 2. 我最常協助解決的三種卡點 -->
     <section id="scenarios" class="block">
       <div class="container">
@@ -637,13 +710,13 @@
           <article class="case-card">
             <div>
               <h3>業務有在跑，但沒有系統</h3>
-              <p>中小企業訂單靠老闆和資深業務撐著，報價、跟進、復盤沒有固定節奏，人一走就斷。需要有人進場把制度建起來，再交給團隊。</p><p style="margin-top:12px;"><a href="https://kevinbeyondthefinishline.blogspot.com/2026/12/blog-post_25.html">看我怎麼把節奏和制度建起來 →</a></p>
+              <p>中小企業訂單靠老闆和資深業務撐著，報價、跟進、復盤沒有固定節奏，人一走就斷。需要有人進場把制度建起來，再交給團隊。</p><p style="margin-top:12px;"><a href="https://kevinbeyondthefinishline.blogspot.com/2026/11/blog-post_29.html" target="_blank" rel="noopener noreferrer">看我怎麼拆解追蹤與週會節奏 →</a></p>
             </div>
           </article>
           <article class="case-card">
             <div>
               <h3>通路卡住，內部沒人能談</h3>
-              <p>經銷商要重整或要換，談判和復盤需要一個不帶內部包袱的人處理，談完把規則留下來。</p><p style="margin-top:12px;"><a href="https://kevinbeyondthefinishline.blogspot.com/2026/12/blog-post_25.html">看我怎麼選獨家經銷商、親自談這一關 →</a></p>
+              <p>經銷商要重整或要換，談判和復盤需要一個不帶內部包袱的人處理，談完把規則留下來。</p><p style="margin-top:12px;"><a href="https://kevinbeyondthefinishline.blogspot.com/2026/12/blog-post_25.html" target="_blank" rel="noopener noreferrer">看我怎麼選獨家經銷商、親自談這一關 →</a></p>
             </div>
           </article>
         </div>
@@ -664,7 +737,7 @@
           <article class="journey-item journey-core">
             <h3>醫療器材核心經歷：福展美 FoxxMed ＆ 崇仁 GaleMed（2009–2015、2017–2026）</h3>
             <p><strong>福展美 FoxxMed，銷售總監（2017–2026，9 年）：</strong>於 9 年任期內主導 OEM/ODM 轉型 OBM 自有品牌，營收從 100 萬美元成長至約 400 萬美元（約 4 倍）；其中曾於 3 年內開發 23 家國際關鍵客戶，進入日本、韓國、德國等歐盟市場與墨西哥。一個國家只進一家獨家經銷商，關鍵談判我親自上陣，談完帶業務一起復盤；透過每週固定回顧，讓誰負責什麼、下一步是什麼都講清楚。</p>
-            <p><strong>崇仁 GaleMed，國際 PM／業務主管／設備支持團隊銷售主管／供應鏈（2009–2015）：</strong>在約 800 人規模的中型醫材企業歷練國際 PM、業務主管、設備支持團隊銷售主管與供應鏈等跨部門管理職務。期間從零組建客戶服務部並把日常作業整理成 SOP，2011 到 2015 年部門業績連續每年成長 20%；後來轉任供應鏈，建立合格供應商名錄並推動二供開發，降低物料短缺風險。</p>
+            <p><strong>崇仁 GaleMed，國際 PM／業務主管／設備支援團隊銷售主管／供應鏈（2009–2015）：</strong>在約 800 人規模的中型醫材企業歷練國際 PM、業務主管、設備支援團隊銷售主管與供應鏈等跨部門管理職務。期間從零組建客戶服務部並把日常作業整理成 SOP，2011 到 2015 年部門業績連續每年成長 20%；後來轉任供應鏈，建立合格供應商名錄並推動二供開發，降低物料短缺風險。</p>
           </article>
 
           <article class="journey-item">
@@ -712,7 +785,7 @@
               <span class="case-meta">2017–2026 · 海外市場與品牌轉型</span>
               <h3 id="case-oem">從 OEM 轉型自有品牌，9 年營收成長約 4 倍</h3>
               <p>情境：企業原本以代工為主，想建立自有品牌並切入日本、韓國、德國等歐盟高門檻市場。</p>
-              <p>做法：一個國家只進一家獨家經銷商，關鍵談判我親自上陣，談完帶業務一起復盤；透過每週固定回顧節奏，把開發、報價與交期落到團隊執行。</p>
+              <p>做法：採一國一獨家經銷策略，將初談視為雙向面試並親自參與，談完帶業務一起復盤；透過樣品或快遞費確認對方投入意願，追蹤市場測試回饋與銷售預估，再以每週固定回顧落實執行。</p>
               <p>結果：於 9 年任期內帶領營收從 100 萬美元成長至約 400 萬美元，並曾於 3 年內開發 23 家國際關鍵客戶。</p>
             </div>
             <span class="case-note">實戰紀錄（完整長文規劃於《終點線之外》發表）</span>
@@ -731,7 +804,7 @@
           <article class="case-card">
             <div>
               <span class="case-meta">2026/10 · 財務與毛利判斷（改編自實務觀察）</span>
-              <h3>營收增加，生意有變好嗎</h3>
+              <h3>營收增加，生意有變好嗎？</h3>
               <p>情境：在這則改編自實務觀察的產品案例中，銷量往上，毛利卻不如預期。</p>
               <p>做法：回頭拆報價邏輯和成本歸屬，逐項找真正侵蝕毛利的地方，不憑感覺。</p>
               <p>結果：把毛損拆到單位成本，問題不在賣不出去，在賣越多虧越多，改善要靠目標成本和追蹤機制。</p>
@@ -744,8 +817,8 @@
               <span class="case-meta">2026/11 · 展會現場危機處理</span>
               <h3 id="case-medica">十多年 MEDICA，最難忘的是差點開不了幕的展位</h3>
               <p>情境：開展前，展位接待條件沒補齊。</p>
-              <p>做法：先把展位、裝潢、家具分開確認，問題出在哪一層就處理哪一層，不混在一起救火。</p>
-              <p>結果：展位準時開幕。事後把確認項目寫成清單，之後每場展覽照著走。</p>
+              <p>做法：當場先鎖定供電、照明、海報與產品展示四項最低接待條件，與團隊分工補齊，不混在一起救火。</p>
+              <p>結果：展位準時開幕。事後把展位、基本裝潢、額外家具分開確認並寫成清單，之後每場展覽照著走。</p>
             </div>
             <a class="read-more" href="https://kevinbeyondthefinishline.blogspot.com/2026/11/medica.html" target="_blank" rel="noopener noreferrer">閱讀完整文章</a>
           </article>
