@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -256,6 +256,46 @@
       object-fit: cover;
       object-position: center top;
       display: block;
+    }
+
+    /* Metrics Strip */
+    .metrics-strip {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--bg-card);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .metric-item {
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: var(--bg-cream);
+    }
+
+    .metric-value {
+      display: block;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--forest);
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      display: block;
+      font-size: 0.85rem;
+      line-height: 1.45;
+      color: var(--text-muted);
+    }
+
+    [id^="case-"] {
+      scroll-margin-top: 96px;
     }
 
     /* Sections */
@@ -563,6 +603,15 @@
         grid-template-columns: 1fr;
       }
 
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      [id^="case-"] {
+        scroll-margin-top: 120px;
+      }
+
       section.block {
         padding: 40px 0;
         scroll-margin-top: 108px;
@@ -583,7 +632,7 @@
       <nav aria-label="Main navigation">
         <a href="#journey">Track</a>
         <a href="#cases">Cases</a>
-        <a href="#cooperation">How we work together</a>
+        <a href="#cooperation">Mandates</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="lang-switch" aria-label="Language">
@@ -600,10 +649,10 @@
         <div class="hero-copy">
           <h1 class="hero-title">Kevin KY Chen</h1>
           <p class="hero-subtitle">International Commercial Leadership | Market Expansion | Team Development</p>
-          <p class="status-note">I help startups and SMEs build their overseas sales and team rhythm. We agree on the period and the outcome, I lead the team on the ground, and when the stage is done I hand over a team that runs on its own.</p> <p class="status-note">Currently full-time at HAION; open to professional exchange. I am not taking on external assignments that conflict with my current role. Interim Executive is my planned next career chapter.</p>
-          <p class="hero-lead">I help companies bring products into overseas markets, build profitable commercial models, and develop teams capable of independent execution.</p>
-          <p>Nearly 20 years in international B2B sales, including 16 years in medical consumables and respiratory care across Europe, the US, Japan, South Korea, and other Asian markets. Led an OEM-to-OBM transition over a 9-year tenure that grew revenue from USD 1M to approx. USD 4M, and developed 23 key international accounts within 3 years. Today, I lead a commercial team across market development, quotations, tenders, shipments, and customer escalations. I start by getting the facts clear, then decide the next step together with the team.</p>
-          <p>Work aside, as of December 2026 I have completed 13 full marathons and a 226 km full-distance triathlon—bringing the same fact-first discipline to leading teams.</p>
+          <p class="status-note">Currently full-time at HAION; open to professional exchange. I am not taking on external assignments that conflict with my current role. Interim Executive is my planned next career chapter.</p>
+          <p class="hero-lead">I help startups and SMEs bring products into overseas markets, build profitable commercial models, and establish execution rhythm. We agree on the period and outcome upfront; I lead the team on the ground, then hand over an operation that runs on its own.</p>
+          <p>Nearly 20 years in international B2B sales, including 16 years in medical consumables and respiratory care across Europe, the US, Japan, South Korea, and other Asian markets. Led an OEM-to-OBM transition over a 9-year tenure that grew revenue from USD 1M to approx. USD 4M, and developed 23 key international accounts within 3 years. Today, I lead a commercial team across market development, quotations, tenders, shipments, and customer escalations.</p>
+          <p>Work aside, as of December 2026 I have completed 13 full marathons and a 226 km full-distance triathlon. I start by getting the facts clear, then decide the next step together with the team.</p>
           <div class="hero-links">
             <a class="link-pill" href="https://www.linkedin.com/in/kevin-chen-businessstragegy/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a class="link-pill" href="https://kevinbeyondthefinishline.blogspot.com/" target="_blank" rel="noopener noreferrer">Read My Management Notes</a>
@@ -619,6 +668,30 @@
       </div>
     </section>
 
+    <!-- Executive Metrics Strip -->
+    <section class="metrics-strip" aria-label="Key Track Record">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <span class="metric-value">~20 Years</span>
+            <span class="metric-label">International B2B sales (16 years in medical devices)</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">~4× Growth</span>
+            <span class="metric-label">OEM-to-OBM transition over 9 years (USD 1M to ~4M)</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">23 Accounts</span>
+            <span class="metric-label">Key international accounts won in 3 years (EU, JP, KR, MX)</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">+20% / yr</span>
+            <span class="metric-label">Built CS department &amp; SOPs; 4 straight years of growth (2011–2015)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 2. Core Challenges I Solve -->
     <section id="scenarios" class="block">
       <div class="container">
@@ -626,20 +699,20 @@
         <div class="cases-grid">
           <article class="case-card">
             <div>
-              <h3>The product is ready, overseas markets are not open yet</h3>
+              <h3>Strong product, untapped overseas markets</h3>
               <p>A small startup team means the founder runs sales, product, and people at once. Overseas channels need someone to take the whole piece, from distributor selection to sales rhythm.</p><p style="margin-top:12px;"><a href="#case-oem">See how I opened Japan, Korea, and EU markets →</a></p>
             </div>
           </article>
           <article class="case-card">
             <div>
-              <h3>Sales are running, but there is no system</h3>
-              <p>Orders depend on the owner and senior salespeople. Quoting, follow-up, and review have no fixed rhythm, and it breaks when someone leaves. I come in, build the system, and hand it to the team.</p><p style="margin-top:12px;"><a href="https://kevinbeyondthefinishline.blogspot.com/2026/12/blog-post_25.html">See how I build rhythm and systems →</a></p>
+              <h3>Active sales, no repeatable system</h3>
+              <p>Orders depend on the owner and senior salespeople. Quoting, follow-up, and review have no fixed rhythm, and it breaks when someone leaves. I come in, build the system, and hand it to the team.</p><p style="margin-top:12px;"><a href="https://kevinbeyondthefinishline.blogspot.com/2026/11/blog-post_29.html" target="_blank" rel="noopener noreferrer">See how I structure follow-up and weekly reviews (Chinese) →</a></p>
             </div>
           </article>
           <article class="case-card">
             <div>
-              <h3>The channel is stuck, and no one inside can negotiate</h3>
-              <p>Distributors need restructuring or replacement. The negotiation and review need someone without internal baggage, who leaves clear rules behind when done.</p><p style="margin-top:12px;"><a href="https://kevinbeyondthefinishline.blogspot.com/2026/12/blog-post_25.html">See how I select exclusive distributors and negotiate in person →</a></p>
+              <h3>Stalled distributors, no neutral negotiator</h3>
+              <p>Distributors need restructuring or replacement. The negotiation and review need someone without internal baggage, who leaves clear rules behind when done.</p><p style="margin-top:12px;"><a href="https://kevinbeyondthefinishline.blogspot.com/2026/12/blog-post_25.html" target="_blank" rel="noopener noreferrer">See how I select exclusive distributors and negotiate in person (Chinese) →</a></p>
             </div>
           </article>
         </div>
@@ -659,14 +732,14 @@
 
           <article class="journey-item journey-core">
             <h3>Core Medical Device Experience: FoxxMed &amp; GaleMed (2009–2015, 2017–2026)</h3>
-            <p><strong>FoxxMed, Sales Director (2017–2026, 9 years): </strong>Led the shift from OEM/ODM to own-brand (OBM) over a 9-year tenure, growing revenue roughly 4× from USD 1M to approx. USD 4M. Within 3 years, developed 23 key international accounts across high-barrier markets including Japan, South Korea, Germany (and the broader EU), and Mexico. Selected one exclusive distributor per country—leading distributor negotiations personally and debriefing with the sales team afterward. Managed execution through fixed weekly reviews that kept ownership and next steps clear.</p>
-            <p><strong>GaleMed, International PM / Sales Manager / Equipment Support Sales Lead &amp; Supply Chain (2009–2015): </strong>Built cross-functional leadership experience at a mid-size medical device enterprise (~800 employees) across International PM, Sales Management, Equipment Support Sales, and Supply Chain. Built the customer service department from scratch and turned daily operations into clear SOPs, delivering 20% annual department revenue growth from 2011 to 2015. Later transitioned to supply chain, establishing an approved vendor list and developing second-source suppliers to reduce shortage risks.</p>
+            <p><strong>FoxxMed, Sales Director (2017–2026, 9 years): </strong>Led the shift from OEM/ODM to own-brand (OBM) over a 9-year tenure, growing revenue roughly 4× from USD 1M to approx. USD 4M. Within 3 years, developed 23 key international accounts across high-barrier markets including Japan, South Korea, Germany (and the broader EU), and Mexico. Selected one exclusive distributor per country, leading distributor negotiations personally and debriefing with the sales team afterward. Managed execution through fixed weekly reviews that kept ownership and next steps clear.</p>
+            <p><strong>GaleMed, International PM / Sales Manager / Equipment Support Sales Lead / Supply Chain Lead (2009–2015): </strong>Built cross-functional leadership experience at a mid-size medical device enterprise (~800 employees) across International PM, Sales Management, Equipment Support Sales, and Supply Chain. Built the customer service department from scratch and turned daily operations into clear SOPs, delivering 20% annual department revenue growth from 2011 to 2015. Later transitioned to supply chain, establishing an approved vendor list and developing second-source suppliers to reduce shortage risks.</p>
           </article>
 
           <article class="journey-item">
             <h3>Entrepreneurship: CP6 Technology, Co-founder &amp; COO (2016–2017, prior to FoxxMed)</h3>
-            <p>Built the business from zero to one—setting up the team, factory operations, SOPs, and ERP firsthand, and delivering projects for Dajia Jenn Lann Temple and FamilyMart.</p>
-            <p>The venture ultimately did not continue. Going through it firsthand taught me how hard building a business is, and one clear rule: do not step into products you do not truly understand—focus on markets you know. That lesson brought me back to medical devices and shaped how I evaluate markets and margins before committing resources.</p>
+            <p>Built the business from zero to one: setting up the team, factory operations, SOPs, and ERP firsthand, and delivering projects for Dajia Jenn Lann Temple and FamilyMart.</p>
+            <p>The venture ultimately did not continue. Going through it firsthand taught me how hard building a business is, and one clear rule: do not step into products you do not truly understand. Focus on markets you know. That lesson brought me back to medical devices and shaped how I evaluate markets and margins before committing resources.</p>
           </article>
 
           <article class="journey-item">
@@ -676,7 +749,7 @@
 
           <article class="journey-item">
             <h3>Education &amp; Credentials</h3>
-            <p>EMBA, National Cheng Kung University (NCKU); International Trade Institute (ITI); International Trade, Chung Yuan Christian University. PMP certified; licensed customs broker. Languages: English, Mandarin, Taiwanese.</p>
+            <p>EMBA, National Cheng Kung University (NCKU); International Trade Institute (ITI); International Trade, Chung Yuan Christian University. PMP certified; licensed customs broker. Languages: English, Mandarin, Taiwanese Hokkien.</p>
           </article>
 
           <article class="journey-item">
@@ -684,7 +757,7 @@
               <div>
                 <h3>Endurance Sports</h3>
                 <p>As of December 2026, I have completed 13 full marathons and a 226 km full-distance triathlon, working toward 100 full marathons.</p>
-                <p>Pacing discipline matters more than a fast start—staying steady early leaves strength for the finish. Serving as a race pacer is the same: you do not run the race for others, you hold a steady rhythm so they stay on track when fatigue sets in.</p>
+                <p>Pacing discipline matters more than a fast start: staying steady early leaves strength for the finish. Serving as a race pacer is the same: you do not run the race for others, you hold a steady rhythm so they stay on track when fatigue sets in.</p>
               </div>
               <figure class="running-figure">
                 <div class="running-photo">
@@ -708,7 +781,7 @@
               <span class="case-meta">2017–2026 · Overseas Expansion &amp; Brand Transformation</span>
               <h3 id="case-oem">OEM-to-OBM Transformation: ~4× Revenue Growth Over 9 Years</h3>
               <p>Situation: A traditionally OEM-focused business aimed to build its own brand and enter high-barrier markets including Japan, South Korea, and Germany (and the broader EU).</p>
-              <p>Action: Selected one exclusive distributor per country—leading key negotiations personally, debriefing with the sales team afterward, and running fixed weekly reviews to keep execution accountable.</p>
+              <p>Action: Applied a one-country, one-exclusive-distributor model, treated initial talks as two-way interviews, and debriefed with the sales team afterward. Used sample or courier fees to confirm partner commitment, tracked market test feedback and sales forecasts, and kept execution accountable through fixed weekly reviews.</p>
               <p>Outcome: Grew revenue from USD 1M to approx. USD 4M over a 9-year tenure, including developing 23 key international accounts within 3 years.</p>
             </div>
             <span class="case-note">Track record summary (long-form essay planned for Beyond the Finish Line)</span>
@@ -719,7 +792,7 @@
               <span class="case-meta">2026/12 · Team Management &amp; Handover</span>
               <h3 id="case-management">The Value of Management Is Making the Team Better</h3>
               <p>If three reps each deliver 10 points, that is 30. If one manager leads two reps to deliver 40, that extra 10 is the value management should create.</p>
-              <p>I measure one thing: whether tasks I once had to teach personally can now be handled independently by someone on the team—and taught to the next person.</p>
+              <p>I measure one thing: whether tasks I once had to teach personally can now be handled independently by someone on the team, and taught to the next person.</p>
             </div>
             <a class="read-more" href="https://kevinbeyondthefinishline.blogspot.com/2026/12/blog-post_25.html" target="_blank" rel="noopener noreferrer">Read full article (Chinese)</a>
           </article>
@@ -727,10 +800,10 @@
           <article class="case-card">
             <div>
               <span class="case-meta">2026/10 · Financial &amp; Margin Judgment (Adapted Case)</span>
-              <h3>Revenue Grew—Did the Business Actually Improve?</h3>
+              <h3>Revenue Grew: Did the Business Actually Improve?</h3>
               <p>Situation: In this adapted product case, sales volume climbed while gross margin lagged expectations.</p>
               <p>Action: Broke down quoting logic and cost allocation item by item to pinpoint what was eroding margin, rather than relying on instinct.</p>
-              <p>Outcome: Traced gross loss down to unit cost—the problem was not weak demand, it was losing more with every extra unit sold. Fixing it required target costing and ongoing tracking.</p>
+              <p>Outcome: Traced gross loss down to unit cost. The problem was not weak demand; it was losing more with every extra unit sold. Fixing it required target costing and ongoing tracking.</p>
             </div>
             <a class="read-more" href="https://kevinbeyondthefinishline.blogspot.com/2026/10/blog-post_27.html" target="_blank" rel="noopener noreferrer">Read full article (Chinese)</a>
           </article>
@@ -740,8 +813,8 @@
               <span class="case-meta">2026/11 · Exhibition Crisis Operations</span>
               <h3 id="case-medica">The MEDICA Booth That Almost Missed Opening</h3>
               <p>Situation: Right before opening, key booth reception setups were still incomplete.</p>
-              <p>Action: Separated booth space, build-out, and furniture checks—solving each layer where the issue actually sat instead of firefighting everything at once.</p>
-              <p>Outcome: Opened on time, and turned the checks into a standard pre-show checklist used for every exhibition since.</p>
+              <p>Action: Focused on the four essentials required to receive visitors (power, lighting, posters, and product display) and split the work with the team instead of firefighting everything at once.</p>
+              <p>Outcome: Opened on time. Afterward, separated booth space, basic build-out, and extra furniture into a standard pre-show checklist used for every exhibition since.</p>
             </div>
             <a class="read-more" href="https://kevinbeyondthefinishline.blogspot.com/2026/11/medica.html" target="_blank" rel="noopener noreferrer">Read full article (Chinese)</a>
           </article>
@@ -752,9 +825,9 @@
     <!-- 5. Next Chapter: Interim Executive — How we work together -->
     <section id="cooperation" class="block">
       <div class="container">
-        <h2 class="section-title">Next Chapter: Interim Executive — How we work together</h2>
+        <h2 class="section-title">Next Chapter: Interim Executive (How We Work Together)</h2>
         <div class="coop-box">
-          <p>My focus is operational mandates rather than advisory-only reports—suited for startup founders, SME owners, and second-generation family business leaders navigating transitions (for example, 6–12 month mandates covering overseas sales setup, distributor restructuring, or team handover).</p>
+          <p>My focus is operational mandates rather than advisory-only reports, suited for startup founders, SME owners, and second-generation family business leaders navigating transitions (for example, 6–12 month mandates covering overseas sales setup, distributor restructuring, or team handover).</p>
           <ul>
             <li>We agree on the period and the outcome at the start, with stage reviews and transparent progress.</li>
             <li>We clarify the scope of authority upfront. Within that scope I drive execution, and major decisions are confirmed with you first.</li>
@@ -791,7 +864,7 @@
 
   <footer>
     <div class="container">
-      <p>Kevin KY Chen｜Beyond the Finish Line</p>
+      <p>Kevin KY Chen | Beyond the Finish Line</p>
       <p>Last updated: December 2026</p>
     </div>
   </footer>
